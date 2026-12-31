@@ -1,5 +1,11 @@
 # Support agent productivity
 
+**[▶ Try it live](https://renec003-cpu.github.io/support-agent-productivity/)** — no install, works in your browser.
+
+![Dashboard screenshot](screenshot.webp)
+
+*By [Rene Cordova](https://renec003-cpu.github.io/) — Director, Global Software Customer Support (IDEXX), now building with AI. Open to Director/VP support & CX roles, remote or Greater Boston: [LinkedIn](https://www.linkedin.com/in/renecordova/) · renec003@gmail.com*
+
 A one-page dashboard for coaching customer support agents. It shows each agent's metrics against targets, and what they needed help with.
 
 All agents, cases, metrics and the product are made up. No real employee or customer data is included.
@@ -15,7 +21,7 @@ All agents, cases, metrics and the product are made up. No real employee or cust
 
 ## How to use it
 
-Download `index.html` and open it in a browser. There is nothing to install, and it works offline.
+Open the [live dashboard](https://renec003-cpu.github.io/support-agent-productivity/), or download `index.html` and open it in a browser. There is nothing to install, and it works offline.
 
 To try other metrics, open **Data**, then **Use your own data**, and paste a CSV with these columns:
 
