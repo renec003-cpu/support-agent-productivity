@@ -2,7 +2,7 @@
 
 **[▶ Try it live](https://renec003-cpu.github.io/support-agent-productivity/)** — no install, works in your browser.
 
-![Dashboard screenshot](screenshot.jpg)
+![Dashboard screenshot](screenshot.svg)
 
 *By [Rene Cordova](https://renec003-cpu.github.io/) — Director, Global Software Customer Support (IDEXX), now building with AI. Open to Director/VP support & CX roles, remote or Greater Boston: [LinkedIn](https://www.linkedin.com/in/renecordova/) · renec003@gmail.com*
 
